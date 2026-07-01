@@ -1,0 +1,6 @@
+A Deep Learning Approach for the Detection of Neovascularization in Fundus Images Using Transfer Learning
+
+Algorithm:  Xception-Network
+
+Accuracy % score: Neovascularization: 98.66 & Risk of macular edema : 100 
+
